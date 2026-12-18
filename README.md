@@ -1,5 +1,6 @@
 ## 👋 关于我
-a plain person
+
+an ordinary person
 
 ### 面向人类 · For Human
 
